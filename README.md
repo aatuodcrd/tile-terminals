@@ -19,24 +19,27 @@ No more dragging and resizing windows by hand — run it and every terminal wind
 
 ## Usage
 
-### Option A — run the app (easiest)
+### Option A — run from the command line (recommended)
 
-1. Download **`Tile Terminals.app`** from this repo.
-2. Move it to `/Applications` (optional).
-3. Double-click it. The first time, macOS will ask you to grant permission to control Terminal — click **OK**.
+```bash
+git clone https://github.com/aatuodcrd/tile-terminals.git
+osascript tile-terminals/"Tile Terminals.applescript"
+```
 
-> Because the app isn't notarized by Apple, the first launch may need you to right-click → **Open**, or go to **System Settings → Privacy & Security** and click **Open Anyway**.
+The first time, macOS asks to let your terminal control Terminal/iTerm — click **OK**.
 
 ### Option B — run the source from Script Editor
 
 1. Open `Tile Terminals.applescript` in **Script Editor**.
 2. Press the **Run** (▶) button.
 
-### Option C — run from the command line
+You can export it as your own app from Script Editor (**File → Export… → File Format: Application**), which macOS trusts because you built it.
 
-```bash
-osascript "Tile Terminals.applescript"
-```
+### Option C — download the prebuilt app
+
+Download `Tile-Terminals.zip` from [Releases](https://github.com/aatuodcrd/tile-terminals/releases/latest), unzip it, and double-click **Tile Terminals.app**.
+
+> The prebuilt app is not signed with an Apple Developer ID or notarized, so macOS will block the first launch. Options A and B avoid this and let you read exactly what runs.
 
 You can also bind it to a keyboard shortcut with a tool like [Raycast](https://raycast.com), [BetterTouchTool](https://folivora.ai), or an Automator Quick Action.
 
@@ -54,7 +57,7 @@ See [`Tile Terminals.applescript`](Tile%20Terminals.applescript) for the fully c
 
 ## Requirements
 
-- macOS (tested on recent versions)
+- macOS 26 Tahoe (developed and tested on 26.5; older versions untested)
 - **Terminal.app** and/or **iTerm2** — at least one of them running
 
 ## License
